@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astroseek-perun.web.app/sitemap.xml

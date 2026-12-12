@@ -1,0 +1,16 @@
+{
+  "name": "Astrolog Perun – Đotiš & Astro Zid",
+  "short_name": "AstroPerun App",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d0b14",
+  "theme_color": "#0d0b14",
+  "description": "Vedski đotiš, zapadna astrologija, efemeride, podznak, nakšatre i lični astrološki kompas.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230d0b14'/%3E%3Ctext x='96' y='125' font-size='96' text-anchor='middle' fill='%23e89f48'%3E%E0%A5%90%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
