@@ -513,10 +513,10 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
         <span class="sigil">ॐ</span>
         <span><b>ASTROLOG PERUN</b><small data-i="brandSub">NATALNA KARTA · VEDSKI ĐOTIŠ · SINASTRIJA</small></span>
       </a>
-      <div class="tools" role="group" aria-label="Izbor jezika">
-        <button class="lang active" data-lang="sr">SR</button>
-        <button class="lang" data-lang="en">EN</button>
-        <button class="lang" data-lang="ru">RU</button>
+      <div class="tools notranslate" role="group" aria-label="Izbor jezika" translate="no">
+        <button class="lang active notranslate" data-lang="sr" translate="no">SR</button>
+        <button class="lang notranslate" data-lang="en" translate="no">EN</button>
+        <button class="lang notranslate" data-lang="ru" translate="no">RU</button>
       </div>
     </div>
     <nav aria-label="Glavna navigacija">
@@ -2117,14 +2117,11 @@ document.getElementById('astroCalcForm').addEventListener('submit', async functi
   document.getElementById('calcSummaryText').textContent =
     `${name} (${dateVal} · ${timeVal}, ${cityObj.name}) – ${lagnaLbl}: ${res.rows[0].sid}, ${nakLbl}: ${res.nakName} (Pada ${res.pada}), ${dashaLbl}: ${res.dashaLord} (Lahiri Ayanamsha ${res.ayanamsha}°).`;
 
-  const reportPlainText =
-`Pozdrav Astrolog Perun! Šaljem podatke sa kalkulatora:
-Ime: ${name}
-Datum i vreme: ${dateVal} u ${timeVal}
-Mesto: ${cityObj.name}
-Đotiš Podznak: ${res.rows[0].sid}
-Nakšatra: ${res.nakName} (Pada ${res.pada})
-Tema: ${focus}`;
+  const reportPlainText = currentLang === 'en'
+    ? `Hello Astrologer Perun! Here are my calculator details:\nName: ${name}\nDate & Time: ${dateVal} at ${timeVal}\nPlace: ${cityObj.name}\nJyotish Ascendant (Lagna): ${res.rows[0].sid}\nNakshatra: ${res.nakName} (Pada ${res.pada})\nTopic: ${focus}`
+    : (currentLang === 'ru'
+      ? `Здравствуйте, Астролог Перун! Отправляю данные из калькулятора:\nИмя: ${name}\nДата и время: ${dateVal} в ${timeVal}\nМесто: ${cityObj.name}\nДжйотиш Асцендент (Лагна): ${res.rows[0].sid}\nНакшатра: ${res.nakName} (Пада ${res.pada})\nТема: ${focus}`
+      : `Pozdrav Astrolog Perun! Šaljem podatke sa kalkulatora:\nIme: ${name}\nDatum i vreme: ${dateVal} u ${timeVal}\nMesto: ${cityObj.name}\nĐotiš Podznak: ${res.rows[0].sid}\nNakšatra: ${res.nakName} (Pada ${res.pada})\nTema: ${focus}`);
 
   window.__lastCalcReport = reportPlainText;
   document.getElementById('copyCalcStatus').textContent = '';
