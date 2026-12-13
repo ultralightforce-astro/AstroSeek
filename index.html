@@ -20,7 +20,10 @@
 <meta property="og:locale" content="sr_RS">
 <meta name="theme-color" content="#0d0b14">
 <meta name="author" content="Astrolog Perun">
+<meta property="og:image" content="https://astroseek-perun.web.app/sto.jpeg">
+<meta property="og:image:alt" content="Astrolog Perun – Natalna karta i Vedski Đotiš">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://astroseek-perun.web.app/sto.jpeg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,6 +62,7 @@
       "url": "https://astroseek-perun.web.app/",
       "email": "astrologperun@gmail.com",
       "telephone": "+381653449573",
+      "image": "https://astroseek-perun.web.app/perun.jpeg",
       "areaServed": ["RS", "DE", "AT", "SE", "BG", "CH", "HR", "BA", "ME", "EU"],
       "sameAs": [
         "https://astroseek.netlify.app/",
@@ -431,10 +435,21 @@ details.faqItem p{margin:10px 0 0;font-size:14.6px;color:var(--muted);line-heigh
   background:rgba(9,14,27,.68);border:1px solid var(--line);border-radius:18px;padding:26px;
   display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;
 }
-.bioEmblem{
-  width:72px;height:72px;border-radius:18px;
-  background:linear-gradient(135deg,rgba(217,181,109,.25),rgba(100,223,223,.18));
-  border:1px solid var(--accent);display:grid;place-items:center;font-size:34px;color:var(--accent2);
+.deskShowcase{
+  margin:22px 0 4px;background:var(--card);border:1px solid rgba(232,159,72,.35);
+  border-radius:18px;overflow:hidden;box-shadow:0 16px 38px rgba(0,0,0,.35);
+}
+.deskShowcase img{
+  width:100%;height:auto;max-height:460px;object-fit:cover;display:block;
+}
+.deskShowcase figcaption{
+  padding:12px 18px;font-size:13px;color:var(--muted);text-align:center;
+  background:rgba(9,14,27,.72);border-top:1px solid var(--line);
+}
+.bioPhoto{
+  width:136px;height:136px;border-radius:50%;object-fit:cover;
+  border:2.5px solid var(--accent);box-shadow:0 10px 28px rgba(0,0,0,.45);
+  display:block;
 }
 .astroBioCard h3{margin:0 0 10px;color:var(--accent2);font-size:21px}
 .astroBioCard p{margin:0 0 12px;color:var(--muted);font-size:15.2px;line-height:1.76}
@@ -456,7 +471,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
   .formGrid,.btnRowTwo{grid-template-columns:1fr}
   .formGrid .full{grid-column:auto}
   .contactChannelsList{grid-template-columns:1fr}
-  .astroBioCard{grid-template-columns:1fr}
+  .astroBioCard{grid-template-columns:1fr;justify-items:center;text-align:left}
+  .bioPhoto{width:124px;height:124px}
 }
 </style>
 </head>
@@ -661,6 +677,11 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
         </div>
       </article>
     </div>
+
+    <figure class="deskShowcase">
+      <img src="sto.jpeg" alt="Radni sto Astrologa Peruna – zapadna natalna karta, vedski đotiš i kristali" loading="lazy">
+      <figcaption data-i="stoCap">Ručna sinteza zapadne natalne karte, vedskog đotiša (D1/D9) i prirodnih kristala u radu Astrologa Peruna</figcaption>
+    </figure>
 
     <div class="calloutSynthesis">
       <h3>Šta se dobija kombinovanjem zapadne i sideralne astrologije — i zašto to mnogi ne rade?</h3>
@@ -1084,7 +1105,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 
       <!-- BIOGRAFIJA ASTROLOGA PERUNA -->
       <div class="astroBioCard">
-        <div class="bioEmblem">ॐ</div>
+        <img class="bioPhoto" src="perun.jpeg" alt="Astrolog Perun – Dejan Pantelić" width="136" height="136" loading="lazy">
         <div>
           <h3 data-i="bioTitle">O Astrologu Perunu — Iskustvo, Znanje i Pristup Radu</h3>
           <p data-i="bioP1">Iza imena <b>Astrolog Perun</b> stoji višedecenijska posvećenost izučavanju nebeskih ciklusa i praktičnom radu sa ljudima iz Srbije, regiona, Evrope i svetske dijaspore. Kroz hiljade detaljno urađenih natalnih, uporednih i porodičnih karata, razvio sam jedinstven metod rada koji spaja <b>drevni i savremeni vedski đotiš</b> (podelne karte D1, D9 Navamšu, D10 Dašamšu, 27 nakšatri, Vimšotari daše i muhurtu) sa <b>zapadnom, helenističkom i modernom astrologijom</b>.</p>
@@ -1404,6 +1425,7 @@ const I18N = {
     tradLead:'Kako su nastale najveće astrološke škole sveta i šta se dobija kada se zapadna i sideralna astrologija spoje u jednu celinu.',
     svgWestCap:'Primer zapadne tropske karte (12 kuća, aspekti i planete)',
     svgVedicCap:'Primer severnoindijske Đotiš karte (D1 Rashi · Lagna i Grahe)',
+    stoCap:'Ručna sinteza zapadne natalne karte, vedskog đotiša (D1/D9) i prirodnih kristala u radu Astrologa Peruna',
     calcSub:'Astronomski proračun · Efemeride', calcTitle:'Izračunaj Podznak, Planete i Mesečevu Nakšatru',
     calcDesc:'Unesi datum, tačno vreme i grad rođenja (ili izaberi grad sa liste) da dobiješ tačne tropske i đotiš (sideralne) položaje podznaka i svih planeta.',
     fName:'Ime ili nadimak', fCity:'Grad rođenja (izaberi ili upiši)', fDate:'Datum rođenja', fTime:'Tačno vreme rođenja',
@@ -1481,6 +1503,7 @@ const I18N = {
     tradLead:'How the world’s greatest astrological traditions evolved and what happens when Western and sidereal astrology are combined.',
     svgWestCap:'Sample Western Tropical Chart (12 houses, aspects & planets)',
     svgVedicCap:'Sample North Indian Jyotish Chart (D1 Rashi · Lagna & Grahas)',
+    stoCap:'Manual synthesis of Western natal charts, Vedic Jyotish (D1/D9), and natural crystals in Astrologer Perun’s practice',
     calcSub:'Astronomical calculation · Ephemeris', calcTitle:'Calculate Your Ascendant, Planets & Lunar Nakshatra',
     calcDesc:'Enter your birth date, exact time, and city (or pick a city from the list) to compute tropical and sidereal (Jyotish) positions for your Ascendant and all planets.',
     fName:'Name or nickname', fCity:'Birth city (select or type)', fDate:'Date of birth', fTime:'Exact birth time',
@@ -1558,6 +1581,7 @@ const I18N = {
     tradLead:'Как возникли великие астрологические школы мира и что даёт объединение западной и сидерической астрологии.',
     svgWestCap:'Пример западной тропической карты (12 домов, аспекты и планеты)',
     svgVedicCap:'Пример североиндийской карты Джйотиш (D1 Раши · Лагна и Грахи)',
+    stoCap:'Ручной синтез западной натальной карты, ведического джйотиш (D1/D9) и натуральных кристаллов в практике Астролога Перуна',
     calcSub:'Астрономический расчёт · Эфемериды', calcTitle:'Рассчитайте Асцендент, Планеты и Лунную Накшатру',
     calcDesc:'Введите дату, точное время и город рождения (или выберите город из списка), чтобы получить тропические и сидерические (джйотиш) положения Асцендента и всех планет.',
     fName:'Имя или псевдоним', fCity:'Город рождения (выберите или введите)', fDate:'Дата рождения', fTime:'Точное время рождения',
