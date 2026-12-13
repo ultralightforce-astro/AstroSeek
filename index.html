@@ -343,6 +343,19 @@ details.faqItem p{margin:10px 0 0;font-size:14.6px;color:var(--muted);line-heigh
 .calcTable td:nth-child(2){color:var(--ink);font-weight:600}
 .calcTable td:nth-child(3){color:var(--accent2);font-weight:700}
 .pSym{display:inline-block;width:22px;color:var(--accent2);font-weight:700}
+.calcShareRow{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+.cShareBtn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:10px 10px;border-radius:10px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);font-weight:700;font-size:13px;
+  cursor:pointer;transition:.15s;text-align:center;
+}
+.cShareBtn:hover{border-color:var(--accent);color:var(--accent2);transform:translateY(-1px)}
+.cShareBtn.wa{border-color:rgba(37,211,102,.55);color:#7ef2a6}
+.cShareBtn.vb{border-color:rgba(123,104,238,.55);color:#c3b8ff}
+.cShareBtn.tg{border-color:rgba(38,165,228,.55);color:#7fd4ff}
+.cShareBtn.cp{border-color:rgba(78,205,196,.55);color:var(--teal)}
+@media(max-width:760px){.calcShareRow{grid-template-columns:1fr 1fr}}
 
 /* Tara Bala */
 .taraBox{
@@ -734,7 +747,13 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
           </table>
           <p style="font-size:13.5px;color:var(--ink);margin:10px 0 14px" id="calcSummaryText"></p>
           <div class="actions">
-            <a id="sendWaBtn" class="btn" href="#" target="_blank" rel="noopener" data-i="sendWaBtnTxt">Pošalji ove podatke za tumačenje</a>
+            <div class="calcShareRow">
+              <a id="sendWaBtn" class="cShareBtn wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+              <a id="sendVbBtn" class="cShareBtn vb" href="viber://chat?number=%2B381653449573">Viber</a>
+              <a id="sendTgBtn" class="cShareBtn tg" href="https://t.me/AstroPerun" target="_blank" rel="noopener">Telegram</a>
+              <button id="copyCalcBtn" class="cShareBtn cp" type="button" data-i="copyCalcTxt">Kopiraj izveštaj</button>
+            </div>
+            <p id="copyCalcStatus" style="font-size:12px;color:var(--teal);margin:8px 0 0;min-height:18px"></p>
           </div>
         </div>
       </div>
@@ -1613,6 +1632,7 @@ const I18N = {
     fSubmit:'Izračunaj kompletnu tabelu',
     thBody:'Tačka / Planeta', thTrop:'Tropski (Zapadna)', thSid:'Sideralni (Đotiš)',
     sendWaBtnTxt:'Pošalji ove podatke za tumačenje',
+    copyCalcTxt:'Kopiraj izveštaj',
     outReady:'Rezultat tvoje natalne karte',
     outHint:'Unesi podatke sa leve strane da vidiš svoj Podznak (Ascendent), Sunce, Mesec, Merkur, Veneru, Mars, Jupiter, Saturn, Rahu i Ketu u oba sistema, kao i Mesečevu nakšatru.',
     taraSub:'Ekskluzivni Đotiš Alat · Lični Dnevni Kompas',
@@ -1756,6 +1776,7 @@ const I18N = {
     fSubmit:'Calculate full planetary table',
     thBody:'Point / Planet', thTrop:'Tropical (Western)', thSid:'Sidereal (Jyotish)',
     sendWaBtnTxt:'Send these details for a reading',
+    copyCalcTxt:'Copy report',
     outReady:'Your Natal Chart Result',
     outHint:'Fill in your details on the left to see your Ascendant (Lagna), Sun, Moon, Mercury, Venus, Mars, Jupiter, Saturn, Rahu, and Ketu in both systems, plus your Moon Nakshatra.',
     taraSub:'Exclusive Jyotish Tool · Personal Daily Compass',
@@ -1899,6 +1920,7 @@ const I18N = {
     fSubmit:'Рассчитать полную таблицу',
     thBody:'Точка / Планета', thTrop:'Тропический (Запад)', thSid:'Сидерический (Джйотиш)',
     sendWaBtnTxt:'Отправить эти данные на разбор',
+    copyCalcTxt:'Копировать отчёт',
     outReady:'Результат вашей натальной карты',
     outHint:'Заполните данные слева, чтобы увидеть Асцендент (Лагну), Солнце, Луну, Меркурий, Венеру, Марс, Юпитер, Сатурн, Раху и Кету в обеих системах, а также лунную накшатру.',
     taraSub:'Эксклюзивный Инструмент Джйотиш · Личный Дневной Компас',
@@ -2095,16 +2117,49 @@ document.getElementById('astroCalcForm').addEventListener('submit', async functi
   document.getElementById('calcSummaryText').textContent =
     `${name} (${dateVal} · ${timeVal}, ${cityObj.name}) – ${lagnaLbl}: ${res.rows[0].sid}, ${nakLbl}: ${res.nakName} (Pada ${res.pada}), ${dashaLbl}: ${res.dashaLord} (Lahiri Ayanamsha ${res.ayanamsha}°).`;
 
-  const waText = encodeURIComponent(
-    `Pozdrav Astrolog Perun! Šaljem podatke sa kalkulatora:
+  const reportPlainText =
+`Pozdrav Astrolog Perun! Šaljem podatke sa kalkulatora:
 Ime: ${name}
 Datum i vreme: ${dateVal} u ${timeVal}
 Mesto: ${cityObj.name}
 Đotiš Podznak: ${res.rows[0].sid}
 Nakšatra: ${res.nakName} (Pada ${res.pada})
-Tema: ${focus}`
-  );
-  document.getElementById('sendWaBtn').href = `https://wa.me/${WA_NUM}?text=${waText}`;
+Tema: ${focus}`;
+
+  window.__lastCalcReport = reportPlainText;
+  document.getElementById('copyCalcStatus').textContent = '';
+  document.getElementById('sendWaBtn').href = `https://wa.me/${WA_NUM}?text=${encodeURIComponent(reportPlainText)}`;
+  document.getElementById('sendVbBtn').href = `viber://chat?number=%2B${WA_NUM}`;
+  document.getElementById('sendTgBtn').href = `https://t.me/AstroPerun`;
+});
+
+document.getElementById('copyCalcBtn').addEventListener('click', async function(){
+  const txt = window.__lastCalcReport || document.getElementById('calcSummaryText').textContent;
+  const st = document.getElementById('copyCalcStatus');
+  if (!txt) return;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(txt);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+    }
+    st.textContent = currentLang === 'en'
+      ? 'Copied! Paste it into Viber, Telegram, or anywhere you like.'
+      : (currentLang === 'ru'
+        ? 'Скопировано! Вставьте текст в Viber, Telegram или любой мессенджер.'
+        : 'Kopirano! Nalepi izveštaj u Viber, Telegram ili bilo koju poruku.');
+  } catch (err) {
+    st.textContent = currentLang === 'en'
+      ? 'Select and copy the summary text above.'
+      : (currentLang === 'ru'
+        ? 'Выделите и скопируйте текст сводки выше.'
+        : 'Označi i kopiraj tekst rezimea iznad.');
+  }
 });
 
 const urlLang = new URLSearchParams(window.location.search).get('lang');
