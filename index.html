@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Astrolog Perun | Natalna Karta, Uporedni Horoskop (Sinastrija), Đotiš i Kristali</title>
-<meta name="description" content="Astrolog Perun – Profesionalna izrada natalne karte, uporedni horoskop (sinastrija), ljubavna i poslovna prognoza budućnosti. Spoj vedskog đotiša i zapadne astrologije, besplatan kalkulator podznaka i nakšatri, muhurta i personalizovani kristali.">
+<meta name="description" content="Astrolog Perun – Profesionalna izrada natalne karte, uporedni horoskop (sinastrija), ljubavni horoskop, karmičke veze, Sade Sati i poslovna prognoza budućnosti. Spoj vedskog đotiša i zapadne astrologije, besplatan kalkulator podznaka i nakšatri, muhurta i personalizovani kristali.">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <link rel="canonical" href="https://astroseek-perun.web.app/">
 <link rel="manifest" href="manifest.json">
@@ -14,8 +14,8 @@
 <link rel="alternate" hreflang="en" href="https://astroseek-perun.web.app/?lang=en">
 <link rel="alternate" hreflang="ru" href="https://astroseek-perun.web.app/?lang=ru">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Astrolog Perun – Natalna Karta, Sinastrija, Vedski Đotiš & Zapadna Astrologija">
-<meta property="og:description" content="Profesionalna natalna karta, uporedni horoskop, ljubavna i poslovna prognoza: spoj vedskog đotiša i zapadne astrologije, precizan kalkulator podznaka i nakšatri, Tara Bala kompas i kristali.">
+<meta property="og:title" content="Astrolog Perun – Natalna Karta, Sinastrija, Karmičke Veze, Sade Sati & Vedski Đotiš">
+<meta property="og:description" content="Profesionalna natalna karta, uporedni horoskop, ljubavni horoskop, karmičke veze, Sade Sati i poslovna prognoza: spoj vedskog đotiša i zapadne astrologije, precizan kalkulator podznaka i nakšatri, Tara Bala kompas i kristali.">
 <meta property="og:url" content="https://astroseek-perun.web.app/">
 <meta property="og:locale" content="sr_RS">
 <meta name="theme-color" content="#0d0b14">
@@ -32,11 +32,11 @@
       "@type": "WebPage",
       "@id": "https://astroseek-perun.web.app/#webpage",
       "url": "https://astroseek-perun.web.app/",
-      "name": "Astrolog Perun – Natalna Karta, Uporedni Horoskop, Đotiš i Zapadna Astrologija",
+      "name": "Astrolog Perun – Natalna Karta, Uporedni Horoskop, Karmičke Veze, Sade Sati i Zapadna Astrologija",
       "inLanguage": ["sr", "en", "ru"],
       "isPartOf": {"@id": "https://astroseek-perun.web.app/#website"},
       "about": {"@id": "https://astroseek-perun.web.app/#service"},
-      "description": "Zvanični portal Astrologa Peruna: izrada natalne karte, uporedni horoskop (sinastrija), vedski đotiš, zapadna astrologija, kalkulator podznaka i planeta, Tara Bala kompas, muhurta i personalizovani kristali."
+      "description": "Zvanični portal Astrologa Peruna: izrada natalne karte, uporedni horoskop (sinastrija), ljubavni horoskop, karmičke veze, Sade Sati, vedski đotiš, zapadna astrologija, kalkulator podznaka i planeta, Tara Bala kompas, muhurta i personalizovani kristali."
     },
     {
       "@type": "WebSite",
@@ -280,6 +280,16 @@ section.sec{padding:48px 0;border-top:1px solid rgba(46,58,88,.6)}
   background:var(--card2);color:var(--teal);border:1px solid var(--line);margin-bottom:10px;width:fit-content;
 }
 
+/* SEO Keyword Cards */
+.seoCard{
+  background:linear-gradient(160deg,var(--card2),var(--card));
+  border:1px solid rgba(232,159,72,.32);border-radius:16px;padding:22px;
+  display:flex;flex-direction:column;justify-content:space-between;
+}
+.seoCard h3{margin:0 0 10px;font-size:19.5px;color:var(--accent2)}
+.seoCard p{margin:0 0 12px;color:var(--muted);font-size:14.8px;line-height:1.72}
+.seoCard p:last-child{margin-bottom:0}
+
 /* 12 Zodiac Signs Interactive Grid with Element Accents */
 .signsTip{
   background:rgba(100,223,223,.08);border:1px solid rgba(100,223,223,.32);
@@ -503,6 +513,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
       <a href="#tara-kompas" data-i="navTara">Dnevni Kompas (Tara)</a>
       <a href="#znaci-tehnike" data-i="navSigns">12 Znakova & Muhurta</a>
       <a href="#zanimljivosti" data-i="navCurio">Zanimljivosti & Svet</a>
+      <a href="#sinastrija-karma-sade-sati" data-i="navSeo">Sinastrija, Karma & Sade Sati</a>
       <a href="#konsultacije" data-i="navConsult">Konsultacije</a>
       <a href="#kristali" data-i="navCrys">Kristali po Rođenju</a>
       <a href="#iskustva" data-i="navRev">Iskustva Klijenata</a>
@@ -577,7 +588,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
         <p>Sve je počelo u drevnom <b>Vavilonu</b>, gde su sveštenici-astronomi hiljadama godina pratili pomračenja i kretanja planeta kao znake sudbine vladara i naroda. Kasnije, u antičkoj <b>Aleksandriji</b>, vavilonska posmatranja spojila su se sa grčkom filozofijom i egipatskom tradicijom dekanata. Tako je rođena <b>helenistička astrologija</b> (Dorotej iz Sidona, Vetije Valens, Klaudije Ptolemej), koja je postavila temelje dvanaest kuća, aspekata, vladarstava i horarne astrologije.</p>
         <p>Preko arapskih astronoma i evropske renesanse razvila se <b>zapadna astrologija</b> zasnovana na <b>tropskom zodijaku</b> (vezanom za godišnja doba i tačku prolećne ravnodnevice). Za šta je ona najbolja? Zapadna astrologija nenadmašno oslikava psihološki profil čoveka, njegove unutrašnje motive, emocionalne potrebe, dinamiku u partnerskim odnosima (uporedni horoskop) i svesne izbore kroz koje rastemo.</p>
 
-        <!-- Čista vektorska Zapadna Natalna Karta (0 KB, bez AI logoa) -->
         <div class="chartSvgBox" aria-label="Primer zapadne natalne karte">
           <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
             <defs>
@@ -589,7 +599,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
             <circle cx="150" cy="150" r="142" fill="url(#wGlow)" stroke="#e89f48" stroke-width="1.8"/>
             <circle cx="150" cy="150" r="114" fill="none" stroke="#3d345c" stroke-width="1.2"/>
             <circle cx="150" cy="150" r="68" fill="none" stroke="#4ecdc4" stroke-width="1" stroke-opacity="0.65"/>
-            <!-- 12 podela zodijaka -->
             <g stroke="#3d345c" stroke-width="1">
               <line x1="150" y1="8" x2="150" y2="82"/><line x1="150" y1="218" x2="150" y2="292"/>
               <line x1="8" y1="150" x2="82" y2="150"/><line x1="218" y1="150" x2="292" y2="150"/>
@@ -598,22 +607,18 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
               <line x1="221" y1="27" x2="184" y2="91"/><line x1="116" y1="209" x2="79" y2="273"/>
               <line x1="273" y1="79" x2="209" y2="116"/><line x1="91" y1="184" x2="27" y2="221"/>
             </g>
-            <!-- ASC - DSC & MC - IC ose -->
             <line x1="10" y1="150" x2="290" y2="150" stroke="#e89f48" stroke-width="1.4" stroke-dasharray="4,3" stroke-opacity="0.75"/>
             <line x1="150" y1="10" x2="150" y2="290" stroke="#4ecdc4" stroke-width="1.2" stroke-dasharray="4,3" stroke-opacity="0.6"/>
-            <!-- Aspekti unutar kruga -->
             <line x1="108" y1="98" x2="206" y2="124" stroke="#4ecdc4" stroke-width="1.4"/>
             <line x1="108" y1="98" x2="168" y2="212" stroke="#e86f51" stroke-width="1.3"/>
             <line x1="206" y1="124" x2="168" y2="212" stroke="#f7c37c" stroke-width="1.3"/>
             <line x1="94" y1="176" x2="196" y2="104" stroke="#6c8cff" stroke-width="1.2"/>
-            <!-- Simboli 12 znakova -->
             <g fill="#f7c37c" font-size="13" text-anchor="middle" dominant-baseline="middle" font-family="serif">
               <text x="183" y="26">♈</text><text x="237" y="56">♉</text><text x="272" y="114">♊</text>
               <text x="272" y="186">♋</text><text x="237" y="244">♌</text><text x="183" y="274">♍</text>
               <text x="117" y="274">♎</text><text x="63" y="244">♏</text><text x="28" y="186">♐</text>
               <text x="28" y="114">♑</text><text x="63" y="56">♒</text><text x="117" y="26">♓</text>
             </g>
-            <!-- Planete u poljima -->
             <g fill="#f5f2eb" font-size="14" font-weight="bold" text-anchor="middle">
               <text x="108" y="96" fill="#f7c37c">☉</text>
               <text x="128" y="88" fill="#4ecdc4">☿</text>
@@ -623,7 +628,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
               <text x="94" y="182" fill="#52b788">♃</text>
               <text x="132" y="220" fill="#b3adc7">♄</text>
             </g>
-            <!-- Oznake ASC / MC -->
             <text x="20" y="145" fill="#e89f48" font-size="9" font-weight="bold">ASC</text>
             <text x="154" y="22" fill="#4ecdc4" font-size="9" font-weight="bold">MC</text>
           </svg>
@@ -637,15 +641,12 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
         <p>U drevnoj Indiji razvio se <b>vedski đotiš</b> („Nauka o Svetlosti“), zapisan u spisima velikih mudraca poput <b>Parashare</b> i <b>Jaiminija</b>. Za razliku od tropskog zodijaka, đotiš koristi <b>sideralni zodijak</b> usklađen sa stvarnim sazvežđima na nebu (uz korekciju poznatu kao <i>Lahiri Ayanamsha</i>). Pored osnovne karte (D1), đotiš koristi <b>podelne karte (Varge)</b> — poput Navamše (D9) za brak i životnu zrelost — i <b>27 lunarnih nakšatri</b>.</p>
         <p><b>Savremeni đotiš</b> nadograđuje ove drevne temelje preciznim astronomskim efemeridama i proverom kroz hiljade modernih životnih slučajeva. Njegova najveća snaga su <b>Vimšotari daše</b> (planetarni životni periodi), pomoću kojih iskusan astrolog može tačno u mesec da vidi kada dolaze sudbinski susret, brak, promena posla, novčani dobitak ili izlazak iz teške faze.</p>
 
-        <!-- Čista vektorska Severnoindijska Đotiš Karta (Kundli D1, 0 KB, bez AI logoa) -->
         <div class="chartSvgBox" aria-label="Primer vedske đotiš karte (Kundli)">
           <svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
             <rect x="14" y="14" width="272" height="272" rx="6" fill="#130f1f" stroke="#e89f48" stroke-width="2"/>
-            <!-- Dijagonale i unutrašnji romb -->
             <line x1="14" y1="14" x2="286" y2="286" stroke="#e89f48" stroke-width="1.3" stroke-opacity="0.8"/>
             <line x1="286" y1="14" x2="14" y2="286" stroke="#e89f48" stroke-width="1.3" stroke-opacity="0.8"/>
             <polygon points="150,14 286,150 150,286 14,150" fill="rgba(78,205,196,0.05)" stroke="#4ecdc4" stroke-width="1.5"/>
-            <!-- Brojevi znakova u kućama -->
             <g fill="#8c84a6" font-size="10.5" font-weight="bold" text-anchor="middle">
               <text x="150" y="132">1</text>
               <text x="82" y="64">2</text>
@@ -660,7 +661,6 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
               <text x="236" y="86">11</text>
               <text x="218" y="64">12</text>
             </g>
-            <!-- Lagna i Grahe (planete) -->
             <g font-size="12" font-weight="bold" text-anchor="middle" font-family="sans-serif">
               <text x="150" y="74" fill="#4ecdc4">Lagna</text>
               <text x="150" y="92" fill="#f7c37c">Ju ♃</text>
@@ -711,7 +711,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
           <label class="full"><span data-i="fFocus">Šta te najviše zanima?</span>
             <select id="uFocus">
               <option value="Kompletna natalna i đotiš analiza">Kompletna natalna i đotiš analiza (D1 + D9 + Daše)</option>
-              <option value="Uporedni horoskop / Sinastrija">Uporedni horoskop (Sinastrija i partnerski odnosi)</option>
+              <option value="Ljubavni i uporedni horoskop / Sinastrija">Ljubavni i uporedni horoskop (Sinastrija i partnerski odnosi)</option>
+              <option value="Karmičke veze i Sade Sati">Karmičke veze, Saturn i Sade Sati analiza</option>
               <option value="Muhurta (izbor najboljeg datuma)">Muhurta (izbor najboljeg datuma za posao, brak, selidbu)</option>
               <option value="Porodično usmerenje">Porodično usmerenje (deca i partner)</option>
               <option value="Personalizovani kristal po rođenju">Personalizovani kristal po datumu i satu rođenja</option>
@@ -805,7 +806,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
           <h3>Uporedni Horoskop (Sinastrija & D9)</h3>
           <p>Spajamo zapadnu sinastriju (međusobne aspekte Sunca, Meseca, Venere, Marsa i Saturna) sa đotiš metodama: 7. kućom, D9 Navamša kartom i slaganjem nakšatri (Kuta sistem). Otkrivamo stvarnu kompatibilnost i potencijal trajanja veze.</p>
         </div>
-        <a href="#konsultacije">Pogledaj vrste analiza ↓</a>
+        <a href="#sinastrija-karma-sade-sati">Detaljnije o sinastriji ↓</a>
       </article>
 
       <article class="card">
@@ -862,6 +863,44 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
     </div>
   </section>
 
+  <!-- 5B. KLJUČNE ASTROLOŠKE TEME: LJUBAVNI HOROSKOP & SINASTRIJA, KARMIČKE VEZE I SADE SATI -->
+  <section id="sinastrija-karma-sade-sati" class="sec">
+    <div class="secHead">
+      <span class="sub" data-i="seoSub">Dubinska analiza odnosa, karme i ciklusa Saturna</span>
+      <h2 data-i="seoTitle">Ljubavni i Uporedni Horoskop (Sinastrija), Karmičke Veze i Sade Sati</h2>
+      <p data-i="seoLead">Tri ključna pojma koja najčešće dovode ljude do detaljne astrološke analize — kada žele da razumeju ljubavni odnos, ponavljajuće životne obrasce ili sedmogodišnji ciklus Saturna.</p>
+    </div>
+
+    <div class="grid3">
+      <article class="seoCard">
+        <div>
+          <span class="tag" data-i="seo1Tag">Ljubav & Kompatibilnost</span>
+          <h3 data-i="seo1Title">Ljubavni i Uporedni Horoskop (Sinastrija)</h3>
+          <p data-i="seo1P1"><b>Ljubavni i uporedni horoskop (sinastrija)</b> upoređuje dve natalne karte kako bi pokazao kakva je stvarna hemija, emocionalna bliskost, strast i dugoročna slagalica između dvoje ljudi. Gledaju se dodiri Sunca, Meseca, Venere, Marsa i Saturna, kao i 5. i 7. kuća ljubavi i partnerstva.</p>
+          <p data-i="seo1P2">U đotišu se na to nadovezuju <b>D9 Navamša</b> (karta bračne i dugoročne dubine) i slaganje lunarnih nakšatri, čime se jasno vidi da li ljubavni odnos donosi miran rast i stabilnost ili snažne lekcije koje traže zrelost oba partnera.</p>
+        </div>
+      </article>
+
+      <article class="seoCard">
+        <div>
+          <span class="tag" data-i="seo2Tag">Duboka Veza & Obrasci</span>
+          <h3 data-i="seo2Title">Karmičke Veze i Karmički Horoskop</h3>
+          <p data-i="seo2P1"><b>Karmičke veze</b> se u natalnoj i uporednoj karti prepoznaju kroz snažne kontakte sa <b>Rahuom i Ketuom</b> (mesečevim čvorovima), Saturnom, retrogradnim planetama i naglašenim 8. ili 12. poljem. Takvi susreti često nose osećaj prepoznavanja od prvog trenutka i snažnu magnetsku privlačnost.</p>
+          <p data-i="seo2P2">Karmički horoskop ne služi da uplaši, već da razjasni <i>zašto</i> se određena lekcija ponavlja, šta je potrebno osvestiti i zatvoriti u odnosu ili sopstvenom ponašanju, i da li veza ima temelj da preraste u zreo i stabilan savez.</p>
+        </div>
+      </article>
+
+      <article class="seoCard">
+        <div>
+          <span class="tag" data-i="seo3Tag">7,5 Godina Ciklusa Saturna</span>
+          <h3 data-i="seo3Title">Šta je Sade Sati i Kako Deluje u Đotišu?</h3>
+          <p data-i="seo3P1"><b>Sade Sati</b> (doslovno „sedam i po“) je čuveni đotiš ciklus u kojem tranzitni <b>Saturn</b> prolazi kroz znak pre natalnog Meseca, zatim kroz sam znak sideralnog Meseca i na kraju kroz znak posle natalnog Meseca — što traje oko sedam do sedam i po godina.</p>
+          <p data-i="seo3P2">Ovaj period donosi duboko preispitivanje prioriteta, odnosa, posla i unutrašnje stabilnosti: uklanja ono što je nestabilno, a učvršćuje ono što ima pravu vrednost. Kroz ličnu kartu i aktivnu <b>Vimšotari dašu</b> tačno se vidi koje faze Sade Satija su zahtevnije, a koje donose konkretan uspeh i zrelost.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <!-- 6. POSEBNA SEKCIJA KONSULTACIJE -->
   <section id="konsultacije" class="sec">
     <div class="secHead">
@@ -882,8 +921,8 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
       <article class="card" style="border-color:var(--accent)">
         <div>
           <span class="tag" data-i="c2Tag">Ljubav, Brak & Karmičke Veze</span>
-          <h3 data-i="c2Title">Uporedni Horoskop (Sinastrija)</h3>
-          <p data-i="c2Desc">Kompletno upoređivanje dve natalne karte: zašto ste se sreli, kakva je emocionalna i karmička veza između vas, gde su tačke sklada a gde izazovi, i kakva je zajednička budućnost odnosa ili braka.</p>
+          <h3 data-i="c2Title">Ljubavni i Uporedni Horoskop (Sinastrija)</h3>
+          <p data-i="c2Desc">Kompletno upoređivanje dve natalne karte: zašto ste se sreli, kakva je ljubavna, emocionalna i karmička veza između vas, gde su tačke sklada a gde izazovi, i kakva je zajednička budućnost odnosa ili braka.</p>
         </div>
       </article>
 
@@ -1068,7 +1107,7 @@ footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-s
 
         <a class="chPill vb" href="viber://chat?number=%2B381653449573">
           <span class="brandCircle" aria-hidden="true">
-            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M11.4 2C6.1 2 2.5 5.3 2.5 10.2c0 2.8 1.2 5.2 3.3 6.7v3.6l3.3-1.8c.7.2 1.5.3 2.3.3 5.3 0 8.9-3.3 8.9-8.2S16.7 2 11.4 2zm3.2 4.3c1.6.4 2.8 1.6 3.2 3.2.1.3-.1.6-.4.7-.3.1-.6-.1-.7-.4-.3-1.2-1.2-2.1-2.4-2.4-.3-.1-.5-.4-.4-.7.1-.3.4-.5.7-.4zm-.5 1.8c.9.2 1.6.9 1.8 1.8.1.3-.1.6-.4.7-.3.1-.6-.1-.7-.4-.1-.5-.5-.9-1-1-.3-.1-.5-.4-.4-.7.1-.3.4-.5.7-.4zm1.9 5.8c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.1.3-.3.4-.1.1-.3.3-.4.4-.1.1-.3.3-.1.5.1.3.7 1.1 1.4 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1.2-.2.7-.8.8-1 .2-.3.3-.2.6-.1.2.1 1.5.7 1.8.8.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M11.4 2C6.1 2 2.5 5.3 2.5 10.2c0 2.8 1.2 5.2 3.3 6.7v3.6l3.3-1.8c.7.2 1.5.3 2.3.3 5.3 0 8.9-3.3 8.9-8.2S16.7 2 11.4 2zm4.6 11.9c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9.9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4-.1.6.4.2.5.7 1.8.8 1.9.1.1.1.3 0 .5-.1.2-.1.3-.3.4-.1.1-.3.3-.4.4-.1.1-.3.3-.1.5.1.3.7 1.1 1.4 1.8 1 .9 1.8 1.2 2.1 1.3.3.1.4.1.6-.1.2-.2.7-.8.8-1 .2-.3.3-.2.6-.1.2.1 1.5.7 1.8.8.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>
           </span>
           <b>Viber</b>
           <span class="chAction">Klikni za Viber</span>
@@ -1408,7 +1447,8 @@ const I18N = {
     promoText:'✦ Povezani portali Astrologa Peruna:',
     navAbout:'O Astrologiji', navTrad:'Zapadna & Đotiš', navCalc:'Astro Kalkulator',
     navTara:'Dnevni Kompas (Tara)', navSigns:'12 Znakova & Muhurta', navCurio:'Zanimljivosti & Svet',
-    navConsult:'Konsultacije', navCrys:'Kristali po Rođenju', navRev:'Iskustva Klijenata', navFaq:'Česta Pitanja', navCont:'Kontakt & O Meni',
+    navSeo:'Sinastrija, Karma & Sade Sati', navConsult:'Konsultacije', navCrys:'Kristali po Rođenju',
+    navRev:'Iskustva Klijenata', navFaq:'Česta Pitanja', navCont:'Kontakt & O Meni',
     heroBadge:'✦ Vedski Đotiš (Lahiri) · Helenistička & Zapadna Astrologija',
     heroTitle:'Duboka astrologija koja povezuje <span>drevno znanje</span> i preciznu životnu analizu.',
     heroLead:'Dobrodošli na zvanični portal Astrologa Peruna. Otkrijte kako drevni i savremeni đotiš, helenistička i zapadna astrologija osvetljavaju vašu prošlost, sadašnjost i buduće korake, izračunajte svoj podznak, planete i Mesečevu nakšatru i saznajte zašto se određene životne priče dešavaju baš vama.',
@@ -1440,13 +1480,28 @@ const I18N = {
     curioSub:'Zanimljivosti iz sveta astrologije · Sideralna perspektiva',
     curioTitle:'Veliki Svetski Događaji Kroz Sideralnu Astrologiju',
     curioLead:'U mundanoj (svetskoj) đotiš astrologiji, položaji sporih planeta (Saturna, Jupitera, Rahua i Ketua) u sideralnom zodijaku najavljuju istorijske prekretnice koje svako može astronomski da proveri.',
+    seoSub:'Dubinska analiza odnosa, karme i ciklusa Saturna',
+    seoTitle:'Ljubavni i Uporedni Horoskop (Sinastrija), Karmičke Veze i Sade Sati',
+    seoLead:'Tri ključna pojma koja najčešće dovode ljude do detaljne astrološke analize — kada žele da razumeju ljubavni odnos, ponavljajuće životne obrasce ili sedmogodišnji ciklus Saturna.',
+    seo1Tag:'Ljubav & Kompatibilnost',
+    seo1Title:'Ljubavni i Uporedni Horoskop (Sinastrija)',
+    seo1P1:'<b>Ljubavni i uporedni horoskop (sinastrija)</b> upoređuje dve natalne karte kako bi pokazao kakva je stvarna hemija, emocionalna bliskost, strast i dugoročna slagalica između dvoje ljudi. Gledaju se dodiri Sunca, Meseca, Venere, Marsa i Saturna, kao i 5. i 7. kuća ljubavi i partnerstva.',
+    seo1P2:'U đotišu se na to nadovezuju <b>D9 Navamša</b> (karta bračne i dugoročne dubine) i slaganje lunarnih nakšatri, čime se jasno vidi da li ljubavni odnos donosi miran rast i stabilnost ili snažne lekcije koje traže zrelost oba partnera.',
+    seo2Tag:'Duboka Veza & Obrasci',
+    seo2Title:'Karmičke Veze i Karmički Horoskop',
+    seo2P1:'<b>Karmičke veze</b> se u natalnoj i uporednoj karti prepoznaju kroz snažne kontakte sa <b>Rahuom i Ketuom</b> (mesečevim čvorovima), Saturnom, retrogradnim planetama i naglašenim 8. ili 12. poljem. Takvi susreti često nose osećaj prepoznavanja od prvog trenutka i snažnu magnetsku privlačnost.',
+    seo2P2:'Karmički horoskop ne služi da uplaši, već da razjasni <i>zašto</i> se određena lekcija ponavlja, šta je potrebno osvestiti i zatvoriti u odnosu ili sopstvenom ponašanju, i da li veza ima temelj da preraste u zreo i stabilan savez.',
+    seo3Tag:'7,5 Godina Ciklusa Saturna',
+    seo3Title:'Šta je Sade Sati i Kako Deluje u Đotišu?',
+    seo3P1:'<b>Sade Sati</b> (doslovno „sedam i po“) je čuveni đotiš ciklus u kojem tranzitni <b>Saturn</b> prolazi kroz znak pre natalnog Meseca, zatim kroz sam znak sideralnog Meseca i na kraju kroz znak posle natalnog Meseca — što traje oko sedam do sedam i po godina.',
+    seo3P2:'Ovaj period donosi duboko preispitivanje prioriteta, odnosa, posla i unutrašnje stabilnosti: uklanja ono što je nestabilno, a učvršćuje ono što ima pravu vrednost. Kroz ličnu kartu i aktivnu <b>Vimšotari dašu</b> tačno se vidi koje faze Sade Satija su zahtevnije, a koje donose konkretan uspeh i zrelost.',
     consSub:'Individualni rad · Prošlost, Sadašnjost i Budućnost',
     consTitle:'Konsultacije: Natalna Karta, Uporedni Horoskop i Životni Put',
     consLead:'Za svakoga ko želi da jasno vidi svoju sudbinu, razume prošlost, proveri slaganje sa partnerom i dobije konkretne odgovore šta ga čeka u narednom periodu.',
     c1Tag:'Kompletan Životni Uvid', c1Title:'Lična Natalna & Đotiš Analiza',
     c1Desc:'Detaljno čitanje vaše karte kroz spoj đotiša (D1, D9, nakšatre, Vimšotari daše) i zapadne astrologije: uvid u ključne događaje iz prošlosti, vaše talente, finansije, karijeru, zdravlje i preciznu prognozu događaja koji dolaze.',
-    c2Tag:'Ljubav, Brak & Karmičke Veze', c2Title:'Uporedni Horoskop (Sinastrija)',
-    c2Desc:'Kompletno upoređivanje dve natalne karte: zašto ste se sreli, kakva je emocionalna i karmička veza između vas, gde su tačke sklada a gde izazovi, i kakva je zajednička budućnost odnosa ili braka.',
+    c2Tag:'Ljubav, Brak & Karmičke Veze', c2Title:'Ljubavni i Uporedni Horoskop (Sinastrija)',
+    c2Desc:'Kompletno upoređivanje dve natalne karte: zašto ste se sreli, kakva je ljubavna, emocionalna i karmička veza između vas, gde su tačke sklada a gde izazovi, i kakva je zajednička budućnost odnosa ili braka.',
     c3Tag:'Porodica & Izbor Datuma', c3Title:'Porodična Karta & Muhurta',
     c3Desc:'Analiza porodične dinamike i potencijala dece, kao i proračun najpovoljnijeg datuma i sata (Muhurta) za venčanje, pokretanje posla, selidbu, kupovinu nekretnine ili važne životne korake.',
     stripTitle:'Želite da zakažete analizu ili postavite pitanje?',
@@ -1486,7 +1541,8 @@ const I18N = {
     promoText:'✦ Connected portals of Astrologer Perun:',
     navAbout:'About Astrology', navTrad:'Western & Jyotish', navCalc:'Astro Calculator',
     navTara:'Daily Compass (Tara)', navSigns:'12 Signs & Muhurta', navCurio:'World Astro Curiosities',
-    navConsult:'Consultations', navCrys:'Birth Crystals', navRev:'Client Reviews', navFaq:'FAQ', navCont:'Contact & About Me',
+    navSeo:'Synastry, Karma & Sade Sati', navConsult:'Consultations', navCrys:'Birth Crystals',
+    navRev:'Client Reviews', navFaq:'FAQ', navCont:'Contact & About Me',
     heroBadge:'✦ Vedic Jyotish (Lahiri) · Hellenistic & Western Astrology',
     heroTitle:'Deep astrology uniting <span>ancient wisdom</span> and precise life analysis.',
     heroLead:'Welcome to the official portal of Astrologer Perun. Discover how ancient and modern Jyotish, Hellenistic, and Western astrology illuminate your past, present, and future steps, calculate your Ascendant, planets, and Moon Nakshatra, and understand why your life unfolds the way it does.',
@@ -1518,13 +1574,28 @@ const I18N = {
     curioSub:'Astrological Curiosities · Sidereal Perspective',
     curioTitle:'Major World Events Seen Through Sidereal Astrology',
     curioLead:'In mundane Jyotish astrology, slow planetary alignments (Saturn, Jupiter, Rahu, and Ketu) in the sidereal zodiac mark verifiable historical turning points.',
+    seoSub:'Deep relationship, karma & Saturn cycle analysis',
+    seoTitle:'Love & Relationship Compatibility (Synastry), Karmic Ties & Sade Sati',
+    seoLead:'Three core themes that bring people to a thorough reading—understanding love dynamics, repeating life patterns, or the seven-and-a-half-year Saturn cycle.',
+    seo1Tag:'Love & Compatibility',
+    seo1Title:'Love & Relationship Compatibility (Synastry)',
+    seo1P1:'<b>Love and relationship compatibility (synastry)</b> compares two birth charts to reveal real chemistry, emotional closeness, attraction, and long-term harmony between two people—examining Sun, Moon, Venus, Mars, and Saturn contacts alongside the 5th and 7th houses.',
+    seo1P2:'In Jyotish, <b>D9 Navamsha</b> (marriage and deeper commitment chart) and lunar Nakshatra compatibility show whether a bond supports steady growth or brings intense lessons requiring maturity from both partners.',
+    seo2Tag:'Deep Bonds & Patterns',
+    seo2Title:'Karmic Relationships & Karmic Chart',
+    seo2P1:'<b>Karmic ties</b> appear in natal and synastry charts through strong links with <b>Rahu and Ketu</b> (lunar nodes), Saturn, retrograde planets, and the 8th or 12th houses—often bringing instant recognition and strong magnetic pull.',
+    seo2P2:'A karmic reading clarifies <i>why</i> a pattern repeats, what needs awareness and closure in a relationship or habit, and whether the connection can mature into a lasting partnership.',
+    seo3Tag:'7.5-Year Saturn Cycle',
+    seo3Title:'What Is Sade Sati and How Does It Work in Jyotish?',
+    seo3P1:'<b>Sade Sati</b> (literally “seven and a half”) is the classic Jyotish transit cycle as <b>Saturn</b> moves through the sign before the natal Moon, across the natal Moon sign itself, and through the sign after it—lasting around seven to seven and a half years.',
+    seo3P2:'It reshapes priorities, relationships, career, and inner grounding—clearing what is unstable and strengthening what endures. Paired with your chart and active <b>Vimshottari Dasha</b>, it shows which phases ask for caution and which bring real achievement and maturity.',
     consSub:'Individual Readings · Past, Present & Future',
     consTitle:'Consultations: Birth Chart, Synastry & Life Path',
     consLead:'For anyone seeking clarity on destiny, understanding their past, checking relationship compatibility, and discovering what lies ahead.',
     c1Tag:'Complete Life Insight', c1Title:'Personal Natal & Jyotish Analysis',
     c1Desc:'In-depth reading combining Vedic Jyotish (D1, D9, Nakshatras, Vimshottari Dashas) and Western astrology: key past events, talents, finances, career, health, and precise timing of upcoming life phases.',
-    c2Tag:'Love, Marriage & Karmic Ties', c2Title:'Relationship Compatibility (Synastry)',
-    c2Desc:'Full comparison of two birth charts: why you met, your emotional and karmic bond, points of harmony and friction, and the long-term outlook for your relationship or marriage.',
+    c2Tag:'Love, Marriage & Karmic Ties', c2Title:'Love & Relationship Compatibility (Synastry)',
+    c2Desc:'Full comparison of two birth charts: why you met, your love, emotional, and karmic bond, points of harmony and friction, and the long-term outlook for your relationship or marriage.',
     c3Tag:'Family & Electional Timing', c3Title:'Family Chart & Muhurta',
     c3Desc:'Family dynamics and children’s potential, plus calculation of the most auspicious date and hour (Muhurta) for weddings, business launches, relocation, real estate, or major milestones.',
     stripTitle:'Ready to book a reading or ask a question?',
@@ -1564,7 +1635,8 @@ const I18N = {
     promoText:'✦ Связанные порталы Астролога Перуна:',
     navAbout:'Об Астрологии', navTrad:'Западная и Джйотиш', navCalc:'Астро Калькулятор',
     navTara:'Дневной Компас (Тара)', navSigns:'12 Знаков и Мухурта', navCurio:'Мировые События',
-    navConsult:'Консультации', navCrys:'Кристаллы по Рождению', navRev:'Отзывы Клиентов', navFaq:'Вопросы (FAQ)', navCont:'Контакт и Обо Мне',
+    navSeo:'Синастрия, Карма и Саде Сати', navConsult:'Консультации', navCrys:'Кристаллы по Рождению',
+    navRev:'Отзывы Клиентов', navFaq:'Вопросы (FAQ)', navCont:'Контакт и Обо Мне',
     heroBadge:'✦ Ведическая Джйотиш (Лахири) · Эллинистическая и Западная Астрология',
     heroTitle:'Глубокая астрология, соединяющая <span>древние знания</span> и точный жизненный анализ.',
     heroLead:'Добро пожаловать на официальный портал Астролога Перуна. Узнайте, как древний и современный джйотиш, эллинистическая и западная астрология освещают ваше прошлое, настоящее и будущие шаги, рассчитайте Асцендент, планеты и лунную накшатру.',
@@ -1596,13 +1668,28 @@ const I18N = {
     curioSub:'Интересное из мира астрологии · Сидерический взгляд',
     curioTitle:'Крупные Мировые События Сквозь Призму Сидерической Астрологии',
     curioLead:'В мунданной астрологии джйотиш положения медленных планет (Сатурна, Юпитера, Раху и Кету) в сидерическом зодиаке отражают исторические переломы, которые легко проверить астрономически.',
+    seoSub:'Глубокий разбор отношений, кармы и цикла Сатурна',
+    seoTitle:'Любовный Гороскоп и Совместимость (Синастрия), Кармические Связи и Саде Сати',
+    seoLead:'Три ключевые темы глубокого разбора — понимание любовных отношений, повторяющихся жизненных сценариев и семилетнего цикла Сатурна.',
+    seo1Tag:'Любовь и Совместимость',
+    seo1Title:'Любовный Гороскоп и Совместимость (Синастрия)',
+    seo1P1:'<b>Любовный гороскоп и синастрия</b> сопоставляют две натальные карты, показывая подлинную химию, эмоциональную близость, притяжение и долгосрочную гармонию пары — по контактам Солнца, Луны, Венеры, Марса и Сатурна, а также 5-му и 7-му домам.',
+    seo1P2:'В джйотиш к этому добавляются <b>D9 Навамша</b> (карта брака и глубины союза) и совместимость лунных накшатр, раскрывая, даёт ли союз спокойный рост или важные уроки зрелости для обоих.',
+    seo2Tag:'Кармические Связи и Сценарии',
+    seo2Title:'Кармические Связи и Кармический Гороскоп',
+    seo2P1:'<b>Кармические связи</b> проявляются в натальной и парной карте через сильные аспекты и соединения с <b>Раху и Кету</b> (лунными узлами), Сатурном, ретроградными планетами и акцентом на 8-м или 12-м доме — нередко вызывая чувство узнавания с первой встречи.',
+    seo2P2:'Кармический разбор помогает понять, <i>почему</i> повторяется сценарий, что важно осознать и завершить в отношениях или привычках и способен ли союз вырасти в зрелое и надёжное партнёрство.',
+    seo3Tag:'7,5 Лет Цикла Сатурна',
+    seo3Title:'Что Такое Саде Сати и Как Он Действует в Джйотиш?',
+    seo3P1:'<b>Саде Сати</b> (буквально «семь с половиной») — известный цикл джйотиш, когда транзитный <b>Сатурн</b> проходит по знаку перед натальной Луной, затем по самому знаку сидерической Луны и по знаку после неё — около семи–семи с половиной лет.',
+    seo3P2:'Этот период перестраивает приоритеты, отношения, работу и внутреннюю опору: убирает хрупкое и укрепляет истинно ценное. В сочетании с картой и периодами <b>Вимшоттари Даша</b> видно, какие этапы требуют осторожности, а какие приносят реальный успех и зрелость.',
     consSub:'Индивидуальная работа · Прошлое, Настоящее и Будущее',
     consTitle:'Консультации: Натальная Карта, Синастрия и Жизненный Путь',
     consLead:'Для тех, кто хочет ясно увидеть свою судьбу, понять прошлое, проверить совместимость с партнёром и узнать, что ждёт впереди.',
     c1Tag:'Полный Разбор Жизни', c1Title:'Личная Натальная и Джйотиш Карта',
     c1Desc:'Глубокий разбор на стыке джйотиш (D1, D9, накшатры, периоды Вимшоттари Даша) и западной астрологии: ключевые события прошлого, таланты, финансы, карьера, здоровье и точный прогноз будущих периодов.',
-    c2Tag:'Любовь, Брак и Кармические Связи', c2Title:'Совместимость (Синастрия)',
-    c2Desc:'Полное сравнение двух натальных карт: зачем вы встретились, эмоциональная и кармическая связь, точки гармонии и вызовов, а также перспективы отношений и брака.',
+    c2Tag:'Любовь, Брак и Кармические Связи', c2Title:'Любовный Гороскоп и Совместимость (Синастрия)',
+    c2Desc:'Полное сравнение двух натальных карт: зачем вы встретились, любовная, эмоциональная и кармическая связь, точки гармонии и вызовов, а также перспективы отношений и брака.',
     c3Tag:'Семья и Выбор Даты', c3Title:'Семейная Карта и Мухурта',
     c3Desc:'Анализ семейной динамики и потенциала детей, а также расчёт наиболее благоприятной даты и часа (Мухурта) для свадьбы, запуска бизнеса, переезда или покупки недвижимости.',
     stripTitle:'Хотите записаться на разбор или задать вопрос?',
